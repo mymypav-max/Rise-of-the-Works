@@ -635,6 +635,33 @@ Les infrastructures annexes ne sont pas des ateliers de transformation directe d
 - Coûts, effectifs, calendrier de maintenance préventive, stock de pièces et niveaux d'amélioration.
 - Présentation détaillée et organisation fonctionnelle du bâtiment de maintenance.
 
+
+### 8.7 Air comprimé
+
+**Décision validée — organisation générale**
+- L'usine dispose d'une station centrale de production d'air comprimé alimentant les équipements pneumatiques et les automatismes.
+- La station comprend **deux compresseurs**, chacun dimensionné pour pouvoir couvrir à lui seul le besoin nominal de l'usine (configuration 2 × 100 %).
+- Une réserve d'air centralisée contribue à absorber les variations de demande et à maintenir temporairement l'alimentation lors d'un incident.
+- La distribution est assurée par un réseau général.
+- Les débits exacts, la pression de service et la capacité du réservoir ne sont pas figés : ils ne sont pas nécessaires au niveau de simulation actuellement retenu.
+
+**Ouvert**
+- Coût de construction et d'exploitation, consommation électrique et modalités de maintenance.
+- Effets précis d'une perte partielle ou totale de l'air comprimé sur les ateliers.
+
+### 8.8 Pompage et réseaux de distribution
+
+**Décision validée — représentation simplifiée**
+- Les pompes nécessaires aux transferts de jus, d'eau, de condensats, de boues et aux circuits de refroidissement sont intégrées aux capacités fonctionnelles des ateliers ou des circuits concernés.
+- Le jeu ne simule pas chaque pompe individuellement. Les stations de pompage ne sont représentées comme équipements autonomes que lorsqu'elles constituent un enjeu de gestion identifiable.
+- Les réseaux industriels sont regroupés en quatre familles : vapeur, électricité, eau industrielle et air comprimé.
+- Chaque réseau possède une capacité disponible, un état général influençant sa fiabilité et un coût d'entretien.
+- Une capacité de réseau insuffisante peut limiter le débit ou la disponibilité des installations raccordées. L'usure, les pertes ou les pannes peuvent dégrader son fonctionnement.
+- Les réseaux sont représentés globalement à l'échelle du site ; le tracé détaillé des tuyauteries, câbles et canalisations n'est pas simulé.
+
+**Ouvert**
+- Valeurs initiales de capacité, coûts d'entretien, niveaux d'amélioration et conséquences chiffrées d'une dégradation ou d'une saturation.
+
 ---
 
 ## 9. Stockages et expédition
