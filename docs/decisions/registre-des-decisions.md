@@ -35,6 +35,7 @@
 |---|---|---|
 | 0.1 | 18/11/2026 | Consolidation des décisions issues de la phase initiale de conception et des échanges sur la sucrerie betteravière, ses infrastructures, ses stockages et son approvisionnement. |
 | 0.2 | 19/11/2026 | Validation globale de l'architecture industrielle initiale des neuf ateliers et de leurs capacités nominales. |
+| 0.3 | 15/12/2026 | Validation de l'architecture globale des utilités : vapeur, cogénération électrique, eau, STEP, air comprimé, réseaux, pompage et maintenance centralisée. Remplacement de la production électrique indépendante au gaz par la cogénération vapeur-électricité. |
 
 ---
 
@@ -531,11 +532,15 @@ Les infrastructures annexes ne sont pas des ateliers de transformation directe d
 
 ### 8.1 Chaufferie et vapeur
 
-**Validé**
-- La chaufferie produit la vapeur nécessaire aux procédés industriels.
-- L'installation initiale est une chaudière au gaz, dimensionnée pour permettre le fonctionnement de l'usine de base.
-- La capacité de la chaudière initiale peut être augmentée jusqu'à une limite.
-- Au-delà de cette limite, le joueur doit investir dans une seconde chaudière.
+**Décision validée — installation initiale et cogénération**
+- La chaufferie initiale fonctionne au gaz.
+- Elle comprend une chaudière d'une capacité nominale de **70 tonnes de vapeur par heure**.
+- Le besoin de référence de l'usine à pleine capacité est fixé à **62,5 t/h**, soit une marge de capacité d'environ 12 %.
+- La vapeur produite alimente les procédés industriels et une turbine de cogénération.
+- Le système distingue deux niveaux fonctionnels : vapeur haute pression destinée à la turbine et vapeur de procédé destinée aux ateliers. Les pressions et températures exactes ne sont pas figées à ce stade.
+- La turbine récupère la vapeur pour produire de l'électricité, puis la vapeur disponible en sortie contribue aux besoins thermiques de l'usine.
+- Pour le modèle de gameplay, la répartition indicative de la consommation de vapeur est : évaporation 70 %, cristallisation 20 %, diffusion et chauffage des jus 2 %, épuration 4 %, séchage et auxiliaires thermiques 2 %, réseau et autres besoins 2 %. Cette répartition est une convention de simulation et non une mesure propre à une usine réelle.
+- La capacité de la chaudière initiale peut être augmentée jusqu'à une limite. Au-delà, le joueur doit investir dans une seconde chaudière.
 - Une évolution ultérieure vers une chaufferie biomasse est prévue.
 
 **Filière biomasse — validée dans son principe**
@@ -549,42 +554,59 @@ Les infrastructures annexes ne sont pas des ateliers de transformation directe d
 - Type précis de combustible biomasse.
 - Capacités, rendements, coûts, besoins de stockage et modalités de cohabitation entre chaudières.
 - Possibilité et intérêt de conserver des chaudières gaz en complément de la biomasse.
+- Pressions, températures et rendements détaillés de la chaîne vapeur-turbine, qui ne sont pas nécessaires au niveau de simulation actuellement retenu.
 
-### 8.2 Station électrique
+### 8.2 Production et distribution électrique
 
-**Validé**
-- L'usine possède une production électrique sur son propre site.
-- L'alimentation électrique n'est pas simplement un achat d'électricité au réseau public.
-- La première solution envisagée est une production au gaz.
-- Des évolutions avancées pourront prendre la forme d'une centrale nucléaire ou d'une centrale hydroélectrique.
-- La solution hydroélectrique suppose la présence d'un cours d'eau à proximité du site et des aménagements adaptés.
+**Décision validée — cogénération et raccordement au réseau**
+- La production électrique initiale sur site est assurée par une turbine alimentée par la vapeur de la chaudière, couplée à un alternateur.
+- La puissance nominale de référence de l'alternateur est fixée à **10 MW**.
+- Pour le modèle de jeu, la production électrique estimée à pleine capacité est d'environ **8,75 MW**, pour une consommation moyenne de référence de l'usine d'environ **7,81 MW**. Ces valeurs constituent des paramètres de gameplay et une estimation de dimensionnement, pas une garantie de performance industrielle.
+- L'installation comprend un poste électrique central et un réseau de distribution alimentant les ateliers et les auxiliaires.
+- Le site est raccordé au réseau public afin de pouvoir acheter de l'électricité lorsque la production interne est insuffisante, notamment au démarrage ou en fonctionnement dégradé. La possibilité de revendre un éventuel surplus pourra être étudiée dans le modèle économique.
+
+**Décision remplacée**
+- L'ancienne proposition d'une première production électrique indépendante au gaz est remplacée par la cogénération vapeur-électricité décrite ci-dessus. Le gaz reste le combustible de la chaudière initiale ; il n'y a pas de centrale électrique au gaz distincte dans l'architecture de départ.
 
 **Ouvert**
-- Statut exact des solutions nucléaire et hydroélectrique : alternatives de progression, choix de scénario ou possibilités cumulables.
-- Capacités, coûts, rendements, contraintes et conditions de déblocage.
-- Possibilité d'augmenter la capacité de la première installation au gaz et limites de cette évolution.
-- Éventuelle connexion au réseau électrique comme secours ou complément.
+- Coûts d'achat et tarif éventuel de revente de l'électricité.
+- Modalités précises de fonctionnement avec le réseau public en cas de panne ou d'insuffisance de la cogénération.
+- Statut et conditions de déblocage d'autres solutions énergétiques avancées, notamment nucléaire ou hydroélectrique, qui ne font pas partie de l'architecture initiale.
 
-### 8.3 Approvisionnement en eau
+### 8.3 Approvisionnement, circuits et recyclage de l'eau
 
-**Validé**
+**Décision validée — alimentation en eau**
 - L'usine est alimentée par le réseau d'eau de ville.
-- La consommation d'eau donne lieu à une facture.
+- La consommation d'eau neuve donne lieu à une facture.
 - Aucun forage ou captage autonome n'est prévu dans le principe actuel.
+- Le modèle distingue l'eau neuve prélevée, l'eau recyclée dans les circuits et l'eau apportée naturellement par les betteraves. Ces flux ne doivent pas être confondus dans le bilan hydraulique.
+
+**Décision validée — paramètres de référence du gameplay**
+- L'appoint d'eau neuve est fixé à **0,20 m³ par tonne de betteraves propres traitées**, soit **1 500 m³/jour** ou **62,5 m³/h** à la capacité nominale de 7 500 t/j.
+- Le rejet d'eaux usées de référence est fixé à **0,60 m³ par tonne de betteraves propres traitées**, soit **4 500 m³/jour** ou **187,5 m³/h** à la capacité nominale.
+- Ces valeurs sont des paramètres simplifiés de gameplay. Le rejet peut être supérieur à l'appoint d'eau neuve car les betteraves apportent elles-mêmes de l'eau au procédé et les circuits comportent des recyclages internes.
+
+**Organisation des circuits — validée**
+- Un circuit de lavage des betteraves comprend la circulation, la clarification mécanique et le recyclage de l'eau, avec appoint et purge.
+- Un circuit de procédé récupère notamment les condensats et l'eau issue du pressage des pulpes pour les réutiliser lorsque cela est pertinent dans le procédé.
+- Un circuit de refroidissement fonctionne en recirculation, avec des pertes et appoints simplifiés.
+- Les circuits et leurs équipements sont représentés globalement ; le jeu ne simule pas chaque pompe, vanne ou canalisation.
 
 **Ouvert**
-- Tarif, règles de facturation, volumes consommés et éventuelles limites de débit.
+- Tarifs, règles de facturation et éventuelles limites de débit du réseau public.
+- Répartition détaillée des consommations et des recyclages entre circuits, si elle devient utile au gameplay.
 
 ### 8.4 Station d'épuration (STEP)
 
-**Validé**
+**Décision validée**
 - Une station d'épuration traite les eaux usées issues de l'activité de l'usine.
+- La capacité nominale initiale de la STEP est fixée à **225 m³/h**, soit **5 400 m³/jour**. Cette capacité offre une marge d'environ 20 % par rapport au rejet de référence de 187,5 m³/h à pleine production.
 - La capacité de traitement est limitée et peut être augmentée par investissement.
-- Une capacité de traitement insuffisante doit constituer une contrainte pour l'exploitation.
+- Une capacité de traitement insuffisante, une saturation ou une panne de la STEP doit constituer une contrainte pour l'exploitation.
 
 **Ouvert**
-- Capacité initiale, coûts, consommations et modalités précises des conséquences d'une saturation.
-- Niveau de détail du traitement et éventuelle réutilisation de l'eau traitée.
+- Coûts, consommations, niveau de détail du traitement et modalités précises des conséquences d'une saturation.
+- Éventuelle réutilisation de l'eau traitée.
 
 ### 8.5 Laboratoire
 
@@ -598,18 +620,20 @@ Les infrastructures annexes ne sont pas des ateliers de transformation directe d
 - Capacité d'analyse, fréquence des contrôles, améliorations et conséquences exactes d'un contrôle insuffisant.
 - Niveau de détail des analyses et indicateurs présentés au joueur.
 
-### 8.6 Maintenance
+### 8.6 Maintenance centralisée
 
-**Validé**
-- La maintenance est assurée par une équipe centralisée de techniciens.
+**Décision validée — organisation générale**
+- La maintenance est assurée par une équipe centralisée de techniciens, dans un atelier de maintenance commun à l'usine.
+- L'installation regroupe les moyens d'intervention mécanique, électrique et automatisme, ainsi qu'un stock de pièces détachées.
 - Un effectif plus important améliore la capacité d'intervention et peut réduire les délais de réparation.
-- Le système V1 ne repose pas sur des compétences détaillées ou une affectation individuelle des techniciens à chaque atelier.
+- Le système V1 ne repose pas sur des compétences détaillées ni sur une affectation individuelle des techniciens à chaque atelier.
 - La maintenance préventive et la vétusté influencent le risque de panne.
 - Une part limitée d'aléatoire demeure : une panne reste possible sur un équipement récent et bien entretenu.
+- Trois catégories d'intervention sont représentées : maintenance préventive, maintenance corrective après panne et maintenance améliorative visant à moderniser les équipements ou leur fiabilité.
 
 **Ouvert**
-- Présentation et fonctionnement détaillé du bâtiment de maintenance.
-- Coûts, effectifs, calendrier de maintenance préventive et niveaux d'amélioration.
+- Coûts, effectifs, calendrier de maintenance préventive, stock de pièces et niveaux d'amélioration.
+- Présentation détaillée et organisation fonctionnelle du bâtiment de maintenance.
 
 ---
 
@@ -800,10 +824,11 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir la durée de conservation des pulpes humides.
 
 ### Énergie et utilités
-- Dimensionner la chaudière initiale et ses extensions.
+- Définir les coûts, tarifs, consommations détaillées et modalités d'exploitation de la chaudière, de la cogénération et du raccordement électrique.
 - Définir la transition vers la biomasse et ses besoins logistiques.
-- Définir les scénarios d'évolution de la production électrique.
-- Dimensionner l'eau et la STEP.
+- Préciser les éventuelles solutions énergétiques avancées et leurs conditions de déblocage.
+- Définir les coûts d'approvisionnement en eau, les modalités de recyclage et les coûts d'exploitation de la STEP.
+- Définir les capacités, coûts et paramètres d'exploitation de l'air comprimé, des réseaux et des équipements de pompage.
 
 ### Produits et économie
 - Définir les conditions de déblocage du sucre en morceaux et des pellets.
@@ -838,7 +863,7 @@ Cette section conserve les évolutions importantes pour éviter qu'une ancienne 
 | Stockage des pellets | Stockage non défini | Silos à pellets distincts des silos à pulpes humides |
 | Approvisionnement en betteraves | Contrats d'approvisionnement uniquement envisagés | Contrats à livraisons automatiques et commandes ponctuelles supplémentaires |
 | Eau | Approvisionnement et traitement regroupés de manière générique | Eau de ville facturée ; STEP distincte et évolutive |
-| Production d'énergie | Achat au réseau électrique envisagé comme possibilité | Production électrique autonome sur site, initialement au gaz, avec évolutions avancées à définir |
+| Production d'énergie | Première production électrique indépendante au gaz | Production électrique initiale par cogénération vapeur-électricité (chaudière gaz et turbine-alternateur) ; raccordement au réseau public pour l'achat de complément et le secours. Les solutions énergétiques avancées restent à définir |
 
 ---
 
