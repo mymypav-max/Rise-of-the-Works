@@ -36,6 +36,7 @@
 | 0.1 | 18/11/2026 | Consolidation des décisions issues de la phase initiale de conception et des échanges sur la sucrerie betteravière, ses infrastructures, ses stockages et son approvisionnement. |
 | 0.2 | 19/11/2026 | Validation globale de l'architecture industrielle initiale des neuf ateliers et de leurs capacités nominales. |
 | 0.3 | 15/12/2026 | Validation de l'architecture globale des utilités : vapeur, cogénération électrique, eau, STEP, air comprimé, réseaux, pompage et maintenance centralisée. Remplacement de la production électrique indépendante au gaz par la cogénération vapeur-électricité. |
+| 0.4 | 16/12/2026 | Validation de la mélasse comme coproduit commercialisable dès la V1, vendu en vrac et stocké séparément. Les capacités de stockage et les paramètres commerciaux restent à définir. |
 
 ---
 
@@ -675,8 +676,9 @@ Les stockages suivants sont distincts :
 1. **Aire extérieure à betteraves** : réserve de matière première avant transformation.
 2. **Silos à pulpes humides** : stockage des pulpes issues de la diffusion avant déshydratation ou évacuation.
 3. **Silos à sucre vrac** : stockage du sucre cristallisé après séchage et refroidissement. Le sucre vrac peut être vendu directement.
-4. **Stockage du sucre en morceaux** : installation dédiée, disponible après investissement dans l'atelier de fabrication correspondant.
-5. **Silos à pellets** : stockage du produit fini issu de la déshydratation, disponible après déblocage de cette filière.
+4. **Cuves à mélasse** : stockage séparé de la mélasse issue de la séparation finale. La mélasse est un coproduit commercialisable dès la V1 et vendue en vrac.
+5. **Stockage du sucre en morceaux** : installation dédiée, disponible après investissement dans l'atelier de fabrication correspondant.
+6. **Silos à pellets** : stockage du produit fini issu de la déshydratation, disponible après déblocage de cette filière.
 
 ### 9.2 Règles de stockage
 
@@ -702,12 +704,13 @@ Les stockages suivants sont distincts :
 **Validé**
 - Le sucre cristallisé en vrac est le produit commercial principal dès le démarrage.
 - Il peut être vendu directement depuis les silos à sucre vrac.
+- La mélasse issue de la centrifugation est un coproduit commercialisable dès la V1. Elle est stockée séparément dans des cuves et vendue en vrac à des clients extérieurs.
 - Le sucre en morceaux devient un produit commercial après investissement dans son atelier dédié.
 - Les pellets issus des pulpes sont un véritable produit commercial, avec des recettes de vente.
 
 **Ouvert**
-- Valorisation commerciale de la mélasse et des écumes.
-- Prix, marges, demande et volumes de vente des différents produits.
+- Valorisation éventuelle des écumes.
+- Prix, marges, demande et volumes de vente des différents produits, notamment de la mélasse.
 
 ### 10.2 Contrats clients
 
