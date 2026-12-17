@@ -40,6 +40,7 @@
 | 0.5 | 17/12/2026 | Validation des capacités initiales de stockage du sucre et de la mélasse, ainsi que des principes de chargement et d'expédition routière des produits et coproduits. |
 | 0.6 | 17/12/2026 | Validation du système commercial simplifié : contrats d'approvisionnement, contrats de vente partiels pour le sucre et la mélasse, ventes complémentaires au marché et conséquences de la saturation des stockages. |
 | 0.7 | 17/12/2026 | Validation d'un marché simplifié de matières premières avec cours de la betterave, du sucre et de la mélasse, transactions immédiates et ordres à cours limite. |
+| 0.8 | 17/12/2026 | Validation de l'architecture générale de gestion financière : trésorerie centralisée, recettes et dépenses, emprunts, suivi de rentabilité et mécanismes de difficultés financières pouvant conduire à un redressement ou à une faillite. |
 
 ---
 
@@ -817,22 +818,50 @@ Ces capacités sont des paramètres de conception du jeu calculés à partir du 
 - Calendrier précis des livraisons contractuelles et traitement des écarts de qualité.
 - Pénalités, tolérances, retards et conséquences financières d'un contrat non honoré.
 - Modalités commerciales des pellets et du sucre en morceaux lorsqu'ils seront débloqués.
-### 10.3 Dépenses et trésorerie
+### 10.3 Gestion financière et trésorerie
 
-**Principe validé — paramètres à définir**
+**Décision validée — architecture générale**
 
-Les postes de dépenses identifiés comprennent :
-- achats de betteraves et combustible ;
-- eau, énergie, consommables et ressources industrielles ;
-- salaires ;
-- maintenance et réparations ;
-- évacuation des pulpes avant déshydratation ;
-- construction, agrandissement et modernisation des installations.
+La gestion financière repose sur une trésorerie centralisée et une comptabilité de gestion simplifiée, conçue pour aider le joueur à piloter son entreprise sans reproduire une comptabilité complète.
 
-Les recettes, dépenses, marges et investissements doivent être suivis dans une gestion économique lisible.
+**Trésorerie**
+- L'entreprise dispose d'un compte bancaire unique dans la V1.
+- Les recettes et dépenses de l'entreprise transitent par ce compte : ventes, achats, salaires, charges, énergie, eau, maintenance, réparations, investissements et remboursements d'emprunts.
+- Le solde de trésorerie est consultable à tout moment.
+- L'ensemble des mouvements est conservé dans un historique consultable.
 
-**Ouvert**
-- Modèle de trésorerie détaillé, prix, coûts unitaires, financement, fiscalité éventuelle et règles de faillite.
+**Recettes, dépenses et investissements**
+- Les recettes comprennent notamment les ventes contractuelles et les ventes sur le marché du sucre et de la mélasse, ainsi que les éventuelles recettes issues des futurs produits.
+- Les dépenses d'exploitation comprennent notamment les achats de betteraves et de combustible, l'eau, l'énergie, les consommables, les salaires, la maintenance, les réparations et l'évacuation des coproduits.
+- Les dépenses d'investissement comprennent la construction, les extensions, les augmentations de capacité, les modernisations et les nouvelles lignes de production.
+- Le coût d'un projet d'investissement doit être présenté au joueur avant sa validation.
+
+**Emprunts**
+- Les emprunts sont disponibles dès la V1 pour financer la construction, les extensions ou un besoin temporaire de trésorerie.
+- Chaque emprunt comporte un capital initial, un taux d'intérêt, une durée de remboursement, des échéances et un capital restant dû.
+- La capacité d'emprunt peut être limitée selon la situation financière de l'entreprise.
+
+**Suivi des performances**
+- Le joueur dispose d'indicateurs lisibles portant notamment sur le chiffre d'affaires, les dépenses d'exploitation, le résultat d'exploitation, les investissements, le résultat net et la trésorerie disponible.
+- Les résultats peuvent être consultés et comparés d'une campagne à l'autre.
+- Le jeu distingue explicitement la rentabilité de l'entreprise et sa trésorerie : une entreprise peut être rentable sur une période tout en rencontrant un manque temporaire de liquidités, notamment en raison des stocks, des délais de paiement ou des investissements.
+
+**Difficultés financières et risque de faillite**
+- Une trésorerie insuffisante déclenche des alertes afin que le joueur puisse réagir avant une situation critique.
+- Un découvert bancaire autorisé permet de supporter temporairement un solde négatif, dans une limite définie.
+- Le dépassement de cette limite peut entraîner le blocage de certains paiements et aggraver les difficultés de l'entreprise.
+- Des difficultés financières persistantes peuvent conduire à une procédure de redressement ou, si la situation ne peut être rétablie, à la faillite.
+- La faillite met fin à la partie dans la V1, sauf si une mécanique de redressement permet au joueur de rétablir sa situation avant cette issue.
+- Le système doit laisser une possibilité de récupération après une mauvaise période ponctuelle : une baisse temporaire de trésorerie ne doit pas provoquer automatiquement la faillite.
+
+**Ouvert — paramètres et modalités à définir**
+- Prix de vente, coûts unitaires, salaires, charges, fiscalité éventuelle et calendrier des encaissements et décaissements.
+- Délais de paiement des clients et fournisseurs, et éventuelles conséquences sur la trésorerie.
+- Taux, durées, échéanciers, garanties éventuelles et plafonds des emprunts.
+- Montant et conditions du découvert autorisé.
+- Seuils et fréquence des alertes financières, ordre de priorité et règles de blocage des paiements.
+- Conditions, durée et modalités d'une éventuelle procédure de redressement, ainsi que les critères conduisant à la faillite.
+- Méthodes exactes de calcul des indicateurs financiers et de comparaison des campagnes.
 
 ---
 
@@ -957,6 +986,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir les capacités et coûts des ateliers de diversification.
 - Définir les taux de couverture contractuelle, les cours initiaux et leur évolution, les volumes disponibles sur le marché, les ordres et les règles de livraison et de pénalité.
 - Définir les coûts, prix, salaires, charges et recettes.
+- Définir les paramètres financiers encore ouverts : délais de paiement, emprunts, découvert autorisé, seuils d'alerte, redressement et faillite.
 
 ### Organisation et calendrier
 - Définir les effectifs nécessaires.
