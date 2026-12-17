@@ -39,6 +39,7 @@
 | 0.4 | 16/12/2026 | Validation de la mélasse comme coproduit commercialisable dès la V1, vendu en vrac et stocké séparément. Les capacités de stockage et les paramètres commerciaux restent à définir. |
 | 0.5 | 17/12/2026 | Validation des capacités initiales de stockage du sucre et de la mélasse, ainsi que des principes de chargement et d'expédition routière des produits et coproduits. |
 | 0.6 | 17/12/2026 | Validation du système commercial simplifié : contrats d'approvisionnement, contrats de vente partiels pour le sucre et la mélasse, ventes complémentaires au marché et conséquences de la saturation des stockages. |
+| 0.7 | 17/12/2026 | Validation d'un marché simplifié de matières premières avec cours de la betterave, du sucre et de la mélasse, transactions immédiates et ordres à cours limite. |
 
 ---
 
@@ -756,53 +757,66 @@ Ces capacités sont des paramètres de conception du jeu calculés à partir du 
 - Valorisation éventuelle des écumes.
 - Prix, marges, demande et volumes de vente des différents produits, notamment de la mélasse.
 
-### 10.2 Contrats clients et ventes complémentaires
+### 10.2 Contrats et marché des matières premières
 
 **Décision validée — principe commercial général**
-- Le système commercial de la V1 reste volontairement simple et lisible. Il ne comprend ni négociations complexes, ni simulation détaillée de la concurrence entre sucreries, ni bourse de matières premières.
-- Le joueur gère des contrats d'approvisionnement en betteraves auprès des agriculteurs, ainsi que des contrats de vente avec des clients pour le sucre et la mélasse.
-- Une interface commerciale centralisée présente les fournisseurs, les clients, les contrats en cours, les volumes engagés, les échéances et les ventes restant à réaliser.
+- Le système commercial de la V1 reste volontairement simple et lisible. Il ne comprend ni négociations complexes, ni simulation détaillée de la concurrence entre sucreries, ni véritable simulation financière d'une bourse.
+- Le joueur gère des contrats d'approvisionnement en betteraves auprès des agriculteurs et des contrats de vente avec des clients pour le sucre et la mélasse.
+- En complément des contrats, un marché simplifié permet d'acheter ou de vendre les matières premières au moyen de cours évolutifs.
+- Une interface commerciale centralisée présente les fournisseurs, les clients, les contrats en cours, les cours du marché, les ordres et l'historique des transactions.
 
 **Décision validée — approvisionnement en betteraves**
 - Les approvisionnements contractuels sont conclus pour une ou plusieurs campagnes, avec un volume défini et un prix d'achat fixé à la signature.
 - Les livraisons contractuelles sont planifiées et réalisées automatiquement pendant la campagne, selon un calendrier à définir.
-- Le joueur peut compléter ses approvisionnements par des achats ponctuels de betteraves. Ces achats sont plus coûteux que les volumes contractuels selon un écart de prix qui reste à définir.
+- Le joueur peut compléter ses approvisionnements par des achats ponctuels sur le marché des betteraves.
 - Les quantités livrées restent exprimées en betteraves brutes, terre comprise, conformément aux règles de réception déjà validées.
+- Les achats sur le marché sont soumis aux capacités disponibles de réception et de stockage des betteraves.
 
 **Décision validée — contrats de vente de sucre et de mélasse**
 - Le joueur peut conclure des contrats de vente avec des clients pour le sucre cristallisé en vrac et pour la mélasse.
 - Chaque contrat définit au minimum un volume, un prix de vente convenu et des modalités ou échéances de livraison.
 - Le volume total engagé par contrat doit être inférieur à la production prévisionnelle de la campagne pour le produit concerné. Le joueur ne doit donc pas considérer que toute la production est automatiquement vendue par les contrats principaux.
-- Cette règle laisse volontairement une partie de la production à commercialiser par des ventes complémentaires. Le taux de couverture contractuelle et la part de production à laisser hors contrat restent à définir.
+- Cette règle laisse volontairement une partie de la production à commercialiser sur le marché. Le taux de couverture contractuelle et la part de production à laisser hors contrat restent à définir.
 - Les contrats sécurisent le prix et l'écoulement du volume engagé, sous réserve du respect des engagements de livraison. Les modalités de pénalité en cas de défaut restent à définir.
 
-**Décision validée — ventes complémentaires**
-- Les volumes prévisionnels non couverts par les contrats principaux doivent pouvoir être vendus en complément, au prix du marché du moment.
-- Le prix de marché du sucre et celui de la mélasse évoluent au cours du temps selon une mécanique simplifiée.
-- La demande disponible limite les quantités pouvant être vendues sur le marché complémentaire. Le joueur ne peut donc pas écouler automatiquement n'importe quel volume à tout moment.
-- Le joueur peut choisir de vendre les volumes disponibles ou de conserver temporairement les produits en stock, en fonction des capacités de stockage et de l'évolution anticipée du marché.
-- Les ventes complémentaires ne sont pas garanties : si la demande est insuffisante ou si le joueur ne trouve pas de débouchés, les stocks augmentent.
+**Décision validée — cours du marché**
+- Le marché comporte trois cours distincts : betteraves, sucre cristallisé et mélasse.
+- Le cours de la betterave sert de référence aux achats complémentaires ; les cours du sucre et de la mélasse servent de référence aux ventes complémentaires.
+- Les cours évoluent indépendamment les uns des autres et sont actualisés périodiquement. Une actualisation hebdomadaire constitue la fréquence de référence retenue pour la V1.
+- Le joueur dispose d'un cours actuel, d'une tendance et d'un historique permettant de suivre les évolutions.
+- Le marché reste abstrait : le jeu ne simule pas les acteurs, les salles de marché, les carnets d'ordres complexes ni les mécanismes financiers réels.
 
-**Décision validée — conséquences de la saturation des stockages**
-- Les silos à sucre et les cuves à mélasse sont des contraintes directes de l'exploitation commerciale.
-- Si les ventes contractuelles et complémentaires ne permettent pas d'évacuer suffisamment de produits, les stockages se remplissent progressivement.
+**Décision validée — transactions immédiates et ordres à cours limite**
+- Pour les betteraves, le joueur peut effectuer un achat immédiat au cours actuel ou placer un ordre d'achat à un prix maximum défini par lui.
+- Pour le sucre et la mélasse, le joueur peut effectuer une vente immédiate au cours actuel ou placer un ordre de vente à un prix minimum défini par lui.
+- Un ordre à cours limite reste en attente tant que le cours du marché ne permet pas son exécution. Il peut être exécuté lorsque le cours atteint le seuil fixé, sous réserve des quantités disponibles sur le marché et dans les stocks du joueur.
+- Le joueur peut consulter, modifier ou annuler ses ordres en attente.
+- Les ordres peuvent être exécutés totalement ou partiellement. Les quantités non exécutées restent disponibles dans le stock du joueur.
+- Un ordre peut expirer à la fin de sa durée de validité. La durée de validité et les règles précises d'exécution restent à définir.
+- Les achats sont limités par les capacités de réception et de stockage disponibles. Les ventes sont limitées par les quantités réellement présentes dans les silos ou les cuves et non déjà engagées ou réservées.
+
+**Décision validée — conséquences de la commercialisation et de la saturation des stockages**
+- Les ventes contractuelles et les ventes sur le marché constituent les deux moyens d'écouler le sucre et la mélasse.
+- Le joueur peut vendre immédiatement ou conserver temporairement les produits en stock dans l'espoir d'obtenir un cours plus favorable.
+- Si les contrats et les ventes sur le marché ne permettent pas d'évacuer suffisamment de produits, les stockages se remplissent progressivement.
 - Lorsqu'un stockage atteint sa capacité maximale, l'atelier produisant le produit concerné doit réduire sa cadence puis s'arrêter si aucun espace ne se libère.
 - Un arrêt de l'atelier concerné peut ensuite provoquer un ralentissement ou un arrêt des ateliers situés en amont, selon les possibilités de tampon et de dérivation du procédé.
 - La reprise de production devient possible lorsque des expéditions ou des ventes libèrent suffisamment de capacité de stockage.
 - La capacité de stockage ne doit pas être dépassée artificiellement : le jeu doit rendre visible le risque de saturation et prévenir le joueur avant l'arrêt.
 
 **Principe validé — simplification du marché**
-- Le marché est représenté par trois facteurs principaux : le prix évolutif, la demande disponible et les volumes déjà engagés par contrat.
-- Les contrats apportent de la visibilité sur une partie des recettes et des débouchés ; les ventes complémentaires offrent une possibilité de valorisation supplémentaire, sans garantie d'écoulement.
+- Le marché repose principalement sur l'évolution des trois cours et sur les décisions d'achat ou de vente du joueur.
+- Les contrats apportent de la visibilité sur une partie des approvisionnements, des recettes et des débouchés ; les transactions sur le marché apportent de la flexibilité mais exposent le joueur aux variations de cours.
 - Le système ne nécessite pas de concurrents contrôlés par l'IA ni de négociations individuelles avec chaque client.
 
 **Ouvert**
+- Valeurs initiales des trois cours, amplitude et règles d'évolution.
+- Paramètres de disponibilité des quantités sur le marché et modalités d'exécution des ordres partiels.
+- Durée de validité des ordres et éventuels frais de transaction.
 - Part exacte de la production prévisionnelle à couvrir par les contrats principaux pour le sucre et la mélasse.
-- Fréquence et amplitude d'évolution des prix de marché, volumes de demande et règles de variation de la demande.
 - Calendrier précis des livraisons contractuelles et traitement des écarts de qualité.
 - Pénalités, tolérances, retards et conséquences financières d'un contrat non honoré.
 - Modalités commerciales des pellets et du sucre en morceaux lorsqu'ils seront débloqués.
-
 ### 10.3 Dépenses et trésorerie
 
 **Principe validé — paramètres à définir**
@@ -941,7 +955,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 ### Produits et économie
 - Définir les conditions de déblocage du sucre en morceaux et des pellets.
 - Définir les capacités et coûts des ateliers de diversification.
-- Définir les taux de couverture contractuelle, les prix, la demande du marché et les règles de livraison et de pénalité.
+- Définir les taux de couverture contractuelle, les cours initiaux et leur évolution, les volumes disponibles sur le marché, les ordres et les règles de livraison et de pénalité.
 - Définir les coûts, prix, salaires, charges et recettes.
 
 ### Organisation et calendrier
