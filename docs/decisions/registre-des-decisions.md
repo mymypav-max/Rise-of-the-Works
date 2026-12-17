@@ -37,6 +37,7 @@
 | 0.2 | 19/11/2026 | Validation globale de l'architecture industrielle initiale des neuf ateliers et de leurs capacités nominales. |
 | 0.3 | 15/12/2026 | Validation de l'architecture globale des utilités : vapeur, cogénération électrique, eau, STEP, air comprimé, réseaux, pompage et maintenance centralisée. Remplacement de la production électrique indépendante au gaz par la cogénération vapeur-électricité. |
 | 0.4 | 16/12/2026 | Validation de la mélasse comme coproduit commercialisable dès la V1, vendu en vrac et stocké séparément. Les capacités de stockage et les paramètres commerciaux restent à définir. |
+| 0.5 | 17/12/2026 | Validation des capacités initiales de stockage du sucre et de la mélasse, ainsi que des principes de chargement et d'expédition routière des produits et coproduits. |
 
 ---
 
@@ -689,11 +690,53 @@ Les stockages suivants sont distincts :
 - Les pulpes humides sont ensilées en silos fermés et étanches ; la fermentation dure 30 jours et la durée maximale de conservation est fixée à 180 jours à compter de la mise en silo. La capacité nominale totale est dimensionnée sur 33 jours de production de pulpes pressées, répartis entre 30 jours de fermentation et 3 jours de réserve opérationnelle. Avec la capacité initiale de 7 500 tonnes de betteraves propres par jour et une production de 0,21 tonne de pulpes pressées par tonne de betteraves propres, cette règle conduit à une capacité nominale totale de **51 975 tonnes de pulpes pressées** (7 500 × 0,21 × 33).
 - Les produits finis peuvent être conservés avant leur vente ou leur expédition.
 
+### 9.3 Capacités initiales de stockage des produits
+
+**Décision validée — sucre cristallisé en vrac**
+- La production nominale de référence est d'environ **1 132 tonnes de sucre fini par jour**.
+- Le stockage initial est dimensionné pour environ cinq jours de production, soit une capacité totale arrondie de **5 700 tonnes**.
+- Le site comprend initialement **trois silos indépendants d'environ 1 900 tonnes chacun**.
+- Des capacités supplémentaires pourront être construites par investissement.
+
+**Décision validée — mélasse**
+- La production de référence est d'environ **327 tonnes de mélasse par jour**.
+- Le stockage initial est dimensionné pour environ sept jours de production, soit une capacité totale de **2 300 tonnes**.
+- Le site comprend initialement **deux cuves indépendantes d'environ 1 150 tonnes chacune**.
+- La mélasse est conservée séparément du sucre et chargée en vrac pour sa commercialisation.
+- Des capacités supplémentaires pourront être construites par investissement.
+
+Ces capacités sont des paramètres de conception du jeu calculés à partir du débit nominal de l'usine. Elles ne constituent pas des prescriptions universelles pour une sucrerie réelle.
+
+### 9.4 Chargement et expédition
+
+**Décision validée — sucre en vrac**
+- Le transport routier constitue le mode d'expédition initial.
+- Le chargement s'effectue directement depuis les silos à sucre.
+- La station initiale comprend **deux postes de chargement**, chacun doté d'une capacité indicative de **40 tonnes par heure**.
+- La charge utile conventionnelle d'un camion est fixée à **25 tonnes** pour le modèle de jeu.
+- À pleine production, l'expédition du sucre représente environ **45 camions par jour**.
+- Le transport ferroviaire pourra être étudié comme une évolution ultérieure ; il ne fait pas partie des moyens initiaux.
+
+**Décision validée — mélasse**
+- La mélasse est expédiée en vrac par camions-citernes.
+- La station initiale comprend **un poste de chargement** d'une capacité indicative de **40 tonnes par heure**.
+- La charge utile conventionnelle d'un camion-citerne est fixée à **25 tonnes** pour le modèle de jeu.
+- À pleine production, l'expédition de la mélasse représente environ **13 camions par jour**.
+
+**Principe validé — pulpes humides**
+- Les pulpes pressées sont évacuées en vrac par transport routier vers des clients agricoles ou industriels tant que la filière de déshydratation n'est pas débloquée.
+- La déshydratation et la production de pellets restent une évolution ultérieure.
+
+**Principes de gameplay**
+- Les postes de chargement et les capacités de stockage constituent des contraintes logistiques.
+- Les retards ou insuffisances d'expédition peuvent saturer les stockages et réduire ou interrompre la production en amont.
+- Les contrats, les calendriers de livraison, les tarifs de transport et les règles de gestion des retards restent à définir.
+
 **Ouvert**
-- Organisation détaillée des zones de chargement et d'expédition.
-- Moyens de transport des produits finis.
-- Gestion des expéditions, des délais et de la capacité de chargement.
-- Éventuelle durée de conservation des autres produits stockés.
+- Durée de conservation du sucre et de la mélasse, si une mécanique de péremption ou de dégradation est jugée utile.
+- Coûts de construction, d'exploitation et d'entretien des silos, cuves et postes de chargement.
+- Règles détaillées de planification des camions, files d'attente, horaires et gestion des retards.
+- Capacité et organisation des installations de chargement des pulpes humides.
 
 ---
 
