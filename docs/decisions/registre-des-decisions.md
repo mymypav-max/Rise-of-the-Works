@@ -43,6 +43,7 @@
 | 0.8 | 17/12/2026 | Validation de l'architecture générale de gestion financière : trésorerie centralisée, recettes et dépenses, emprunts, suivi de rentabilité et mécanismes de difficultés financières pouvant conduire à un redressement ou à une faillite. |
 | 0.9 | 19/12/2026 | Validation d'une gestion simplifiée du personnel de production : effectif fixe requis par atelier selon son niveau, coût salarial fixe par salarié et rémunération toute l'année. La maintenance est traitée séparément. |
 | 1.0 | 19/12/2026 | Validation de l'organisation simplifiée de la maintenance : équipe centralisée, effectif global, interventions préventives et correctives, arbitrage entre coût de l'équipe et conséquences des pannes. |
+| 1.1 | 19/12/2026 | Validation de l'architecture générale des pannes et de la mobilisation des techniciens selon leur gravité : 1 technicien pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Confirmation des mini-jeux de maintenance prioritaires et de leur effet sur le temps d'intervention. |
 
 ---
 
@@ -910,7 +911,8 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 - Coût salarial et unité de calcul.
 - Coût, disponibilité et règles de gestion des pièces détachées et consommables.
 - Fréquence, durée, coût et effets des opérations préventives.
-- Durées de réparation, gravité des pannes et influence exacte de l'effectif sur les délais et les interventions simultanées.
+- Durées et coûts des réparations, fréquence des pannes et effets chiffrés de l'effectif sur les délais.
+- Les besoins en techniciens par gravité sont fixés comme base de gameplay : 1 pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Des besoins particuliers par équipement pourront être précisés si nécessaire.
 
 ### 11.2 Supervision
 
@@ -938,11 +940,39 @@ Un indicateur synthétique de l'état général de l'usine a été envisagé.
 
 ### 12.1 Pannes
 
-**Validé**
-- Les pannes sont influencées par la vétusté et le manque de maintenance préventive.
-- Une part limitée d'aléatoire subsiste.
-- La réparation est assurée par l'équipe centralisée de techniciens.
-- La taille de cette équipe influence les délais d'intervention.
+**Décision validée — fonctionnement général**
+- L'apparition des pannes dépend notamment de l'usure des équipements et de l'état de la maintenance préventive. Une part limitée d'aléatoire subsiste afin qu'une panne reste possible même sur une installation correctement entretenue.
+- L'état des équipements évolue avec leur utilisation et leur entretien. Le risque de panne augmente avec l'usure et un entretien insuffisant.
+- Les pannes sont classées en trois niveaux de gravité :
+  - **Mineure** : fonctionnement dégradé ou capacité réduite, sans arrêt systématique de l'équipement.
+  - **Majeure** : arrêt de l'équipement concerné.
+  - **Critique** : arrêt d'un atelier ou d'une partie importante de la chaîne de production.
+- Les conséquences d'une panne peuvent se propager dans la chaîne : accumulation ou épuisement des stocks intermédiaires, ralentissement ou arrêt des ateliers en amont ou en aval, baisse de production et perte de recettes. Les stocks tampons peuvent absorber temporairement certains arrêts.
+- Une panne déclenche une alerte et une intervention corrective. Le joueur peut consulter l'équipement concerné, décider de la priorité de traitement et suivre l'attente puis la réparation.
+- La durée de réparation dépend principalement de la gravité de la panne et de la disponibilité de l'équipe de maintenance. Les pièces détachées et consommables constituent des coûts distincts des salaires.
+- En intercampagne, le joueur peut organiser les opérations préventives, la remise en état des équipements usés et la préparation de la campagne suivante.
+
+**Décision validée — mobilisation des techniciens**
+- Chaque intervention corrective mobilise un nombre de techniciens défini selon la gravité de la panne :
+  - **Panne mineure : 1 technicien**.
+  - **Panne majeure : 2 techniciens**.
+  - **Panne critique : 3 techniciens**.
+- Ces valeurs constituent la règle de base de la V1. Des besoins spécifiques à certains équipements pourront être précisés ultérieurement si le gameplay le justifie.
+- Les techniciens mobilisés restent indisponibles pour une autre intervention pendant la durée de leur réparation.
+- Plusieurs pannes peuvent être traitées simultanément si l'effectif total disponible est suffisant pour couvrir les besoins cumulés. Par exemple, une équipe de quatre techniciens peut traiter simultanément une panne critique et une panne mineure, ou deux pannes majeures.
+- Si l'effectif disponible ne permet pas de lancer toutes les interventions, les pannes en attente sont traitées successivement. Le joueur peut choisir leur ordre de priorité.
+- Le joueur choisit librement la taille de l'équipe centralisée. Un effectif plus important augmente la capacité de traitement simultané, mais entraîne des charges salariales annuelles plus élevées.
+
+**Principe validé — conséquences de production**
+- Une panne peut réduire la capacité de l'équipement ou interrompre son fonctionnement selon sa gravité.
+- L'impact sur la production dépend de la place de l'équipement dans la chaîne, des capacités restantes des équipements en parallèle et des stocks tampons disponibles.
+- Les pannes simultanées peuvent donc provoquer des pertes de production plus importantes lorsque l'effectif de maintenance est insuffisant pour les traiter rapidement.
+
+**Ouvert**
+- Probabilités et fréquence des pannes, seuils d'usure et paramètres d'influence de la maintenance préventive.
+- Durées de réparation selon les équipements et les niveaux de gravité.
+- Coûts des pièces, consommables et réparations.
+- Modalités détaillées de planification et de priorité des interventions préventives et correctives.
 
 ### 12.2 Mini-jeux prioritaires
 
