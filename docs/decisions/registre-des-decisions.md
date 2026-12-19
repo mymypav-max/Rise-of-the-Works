@@ -44,6 +44,7 @@
 | 0.9 | 19/12/2026 | Validation d'une gestion simplifiée du personnel de production : effectif fixe requis par atelier selon son niveau, coût salarial fixe par salarié et rémunération toute l'année. La maintenance est traitée séparément. |
 | 1.0 | 19/12/2026 | Validation de l'organisation simplifiée de la maintenance : équipe centralisée, effectif global, interventions préventives et correctives, arbitrage entre coût de l'équipe et conséquences des pannes. |
 | 1.1 | 19/12/2026 | Validation de l'architecture générale des pannes et de la mobilisation des techniciens selon leur gravité : 1 technicien pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Confirmation des mini-jeux de maintenance prioritaires et de leur effet sur le temps d'intervention. |
+| 1.2 | 19/12/2026 | Validation de la maintenance préventive : suivi de l'usure par équipement, trois politiques d'entretien (économique, standard, renforcée), interventions planifiées mobilisant l'équipe centralisée et opérations de remise en état privilégiées pendant l'intercampagne. |
 
 ---
 
@@ -903,6 +904,19 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 - Les interventions préventives et correctives mobilisent les ressources de la même équipe centralisée. Leur organisation doit donc créer un arbitrage simple entre entretenir les installations et répondre aux incidents.
 - Plusieurs pannes simultanées peuvent mettre l'usine en difficulté si l'équipe ne peut pas les traiter rapidement.
 
+**Décision validée — suivi de l'usure et politiques préventives**
+- Chaque équipement dispose d'un indicateur d'usure qui évolue avec son utilisation et son entretien.
+- L'usure est présentée au joueur par trois états visuels : bon état (vert), usure à surveiller (orange) et état critique (rouge).
+- Le joueur choisit une politique de maintenance préventive pour chaque équipement parmi trois niveaux :
+  - **Économique** : interventions plus espacées, dépenses préventives réduites, mais usure plus importante et risque de panne supérieur.
+  - **Standard** : entretien régulier constituant un compromis entre dépenses et fiabilité.
+  - **Renforcée** : interventions plus fréquentes, dépenses supérieures, usure et risque de panne réduits.
+- Les politiques déterminent automatiquement les échéances d'intervention. Le joueur n'a pas à planifier manuellement chaque opération courante.
+- Les interventions préventives mobilisent la même équipe centralisée que les réparations correctives. Elles mobilisent des techniciens pendant une durée définie et entraînent des coûts de consommables et, selon les opérations, de pièces.
+- Une intervention préventive nécessite l'arrêt temporaire de l'équipement concerné. Pendant la campagne, le joueur arbitre entre la continuité de la production et l'entretien de l'installation.
+- Les opérations préventives peuvent être réalisées pendant la campagne ou l'intercampagne. Les révisions importantes, remises en état des équipements usés et préparations de campagne sont privilégiées pendant l'intercampagne.
+- La maintenance renforcée réduit le risque de panne sans jamais le supprimer totalement.
+
 **Principe validé — paramètres à définir**
 - Les éventuelles spécialités techniques (mécanique, électricité, automatisme) pourront être représentées de manière abstraite si cela apporte un intérêt réel au gameplay ; aucune gestion individuelle de ces compétences n'est retenue à ce stade.
 
@@ -910,7 +924,8 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 - Effectif de maintenance recommandé selon la taille et le niveau de l'usine.
 - Coût salarial et unité de calcul.
 - Coût, disponibilité et règles de gestion des pièces détachées et consommables.
-- Fréquence, durée, coût et effets des opérations préventives.
+- Fréquence exacte des opérations selon chaque politique, seuils d'usure et effets chiffrés sur le risque de panne.
+- Durée, coût et nombre de techniciens requis pour chaque type d'opération préventive.
 - Durées et coûts des réparations, fréquence des pannes et effets chiffrés de l'effectif sur les délais.
 - Les besoins en techniciens par gravité sont fixés comme base de gameplay : 1 pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Des besoins particuliers par équipement pourront être précisés si nécessaire.
 
@@ -969,7 +984,7 @@ Un indicateur synthétique de l'état général de l'usine a été envisagé.
 - Les pannes simultanées peuvent donc provoquer des pertes de production plus importantes lorsque l'effectif de maintenance est insuffisant pour les traiter rapidement.
 
 **Ouvert**
-- Probabilités et fréquence des pannes, seuils d'usure et paramètres d'influence de la maintenance préventive.
+- Probabilités et fréquence des pannes, seuils d'usure et coefficients chiffrés d'influence des trois politiques de maintenance préventive.
 - Durées de réparation selon les équipements et les niveaux de gravité.
 - Coûts des pièces, consommables et réparations.
 - Modalités détaillées de planification et de priorité des interventions préventives et correctives.
@@ -1054,7 +1069,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir les effectifs nécessaires.
 - Définir le calendrier des campagnes et de l'intercampagne.
 - Définir l'échelle de temps et les vitesses de jeu.
-- Définir les règles de maintenance, d'incident et les mini-jeux.
+- Définir les paramètres chiffrés de maintenance préventive et corrective, les incidents et les mini-jeux.
 
 ### Conception technique et visuelle
 - Confirmer le moteur et le langage.
