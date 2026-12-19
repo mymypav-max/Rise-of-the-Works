@@ -42,6 +42,7 @@
 | 0.7 | 17/12/2026 | Validation d'un marché simplifié de matières premières avec cours de la betterave, du sucre et de la mélasse, transactions immédiates et ordres à cours limite. |
 | 0.8 | 17/12/2026 | Validation de l'architecture générale de gestion financière : trésorerie centralisée, recettes et dépenses, emprunts, suivi de rentabilité et mécanismes de difficultés financières pouvant conduire à un redressement ou à une faillite. |
 | 0.9 | 19/12/2026 | Validation d'une gestion simplifiée du personnel de production : effectif fixe requis par atelier selon son niveau, coût salarial fixe par salarié et rémunération toute l'année. La maintenance est traitée séparément. |
+| 1.0 | 19/12/2026 | Validation de l'organisation simplifiée de la maintenance : équipe centralisée, effectif global, interventions préventives et correctives, arbitrage entre coût de l'équipe et conséquences des pannes. |
 
 ---
 
@@ -885,8 +886,31 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 
 ### 11.2 Maintenance
 
-**À traiter dans un point de conception spécifique**
-- L'organisation, les effectifs, les compétences éventuelles, les coûts et le fonctionnement de la maintenance ne sont pas définis par la décision relative au personnel de production.
+**Décision validée — organisation générale**
+- La maintenance est assurée par une **équipe centralisée**, commune à l'ensemble du site industriel. Les techniciens ne sont pas affectés en permanence à un atelier précis.
+- Le joueur choisit l'effectif global de l'équipe de maintenance en fonction de la taille de l'usine, de son niveau de développement et de ses besoins.
+- La gestion reste collective : pas de gestion individuelle des techniciens, de compétences personnelles, de parcours de carrière ni de planning détaillé.
+- L'effectif disponible influence la capacité à traiter plusieurs interventions simultanément, les délais moyens d'attente et la capacité à réaliser les opérations préventives.
+- Une équipe plus importante représente un coût salarial supérieur, mais permet de réduire les délais d'intervention et de mieux entretenir les installations. Le joueur doit arbitrer entre ce coût permanent et les pertes de production ou financières provoquées par les pannes.
+- Les salariés de maintenance suivent le principe de rémunération fixe par salarié retenu pour le personnel de production ; ils constituent un coût de personnel de l'entreprise.
+- Les pièces détachées et consommables de maintenance constituent des dépenses distinctes des salaires.
+
+**Décision validée — types d'intervention**
+- La maintenance comprend deux catégories d'intervention :
+  - **Préventive** : opérations planifiées visant à réduire la probabilité de panne ou la dégradation des équipements. Certaines opérations peuvent nécessiter l'arrêt temporaire de l'installation concernée.
+  - **Corrective** : interventions déclenchées à la suite d'une panne afin de remettre l'équipement en état de fonctionnement.
+- Les interventions préventives et correctives mobilisent les ressources de la même équipe centralisée. Leur organisation doit donc créer un arbitrage simple entre entretenir les installations et répondre aux incidents.
+- Plusieurs pannes simultanées peuvent mettre l'usine en difficulté si l'équipe ne peut pas les traiter rapidement.
+
+**Principe validé — paramètres à définir**
+- Les éventuelles spécialités techniques (mécanique, électricité, automatisme) pourront être représentées de manière abstraite si cela apporte un intérêt réel au gameplay ; aucune gestion individuelle de ces compétences n'est retenue à ce stade.
+
+**Ouvert**
+- Effectif de maintenance recommandé selon la taille et le niveau de l'usine.
+- Coût salarial et unité de calcul.
+- Coût, disponibilité et règles de gestion des pièces détachées et consommables.
+- Fréquence, durée, coût et effets des opérations préventives.
+- Durées de réparation, gravité des pannes et influence exacte de l'effectif sur les délais et les interventions simultanées.
 
 ### 11.2 Supervision
 
