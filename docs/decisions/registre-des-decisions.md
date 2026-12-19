@@ -41,6 +41,7 @@
 | 0.6 | 17/12/2026 | Validation du système commercial simplifié : contrats d'approvisionnement, contrats de vente partiels pour le sucre et la mélasse, ventes complémentaires au marché et conséquences de la saturation des stockages. |
 | 0.7 | 17/12/2026 | Validation d'un marché simplifié de matières premières avec cours de la betterave, du sucre et de la mélasse, transactions immédiates et ordres à cours limite. |
 | 0.8 | 17/12/2026 | Validation de l'architecture générale de gestion financière : trésorerie centralisée, recettes et dépenses, emprunts, suivi de rentabilité et mécanismes de difficultés financières pouvant conduire à un redressement ou à une faillite. |
+| 0.9 | 19/12/2026 | Validation d'une gestion simplifiée du personnel de production : effectif fixe requis par atelier selon son niveau, coût salarial fixe par salarié et rémunération toute l'année. La maintenance est traitée séparément. |
 
 ---
 
@@ -867,18 +868,25 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 
 ## 11. Personnel, organisation et supervision
 
-### 11.1 Personnel
+### 11.1 Personnel de production affecté aux ateliers
 
-**Validé**
-- Le personnel permanent est présent et rémunéré toute l'année, y compris pendant l'intercampagne.
-- Les ateliers de production ont un effectif minimum nécessaire à leur fonctionnement.
-- Un sous-effectif peut réduire la capacité ou arrêter un atelier.
-- Les responsables d'atelier sont prévus et peuvent améliorer la productivité, l'organisation, la qualité d'exécution ou les temps d'arrêt.
-- La gestion individuelle approfondie des salariés n'est pas prévue pour la V1.
-- Les techniciens de maintenance forment une équipe centralisée.
+**Décision validée — principe de gestion simplifiée**
+- Chaque atelier de production possède un effectif requis, déterminé par son niveau de développement.
+- Le passage d'un atelier à un niveau supérieur augmente son besoin en personnel et peut nécessiter des embauches supplémentaires.
+- Chaque salarié représente un coût salarial fixe pour l'entreprise.
+- Les salariés affectés aux ateliers sont rémunérés toute l'année, y compris pendant l'intercampagne.
+- La gestion porte sur les effectifs globaux et les besoins des ateliers ; il n'y a pas de gestion individuelle des salariés, de planning de postes, de rotations ou d'horaires de travail dans la V1.
+- Les effectifs indiqués dans les premières propositions sont des exemples de travail et ne constituent pas encore des valeurs validées.
 
 **Ouvert**
-- Effectifs exacts, rémunérations, coûts, effets chiffrés des responsables et règles d'embauche.
+- Effectif requis pour chaque atelier et chaque niveau.
+- Coût salarial fixe par salarié et unité de temps retenue pour son calcul.
+- Règles d'embauche et de licenciement, ainsi que le traitement d'un éventuel sous-effectif.
+
+### 11.2 Maintenance
+
+**À traiter dans un point de conception spécifique**
+- L'organisation, les effectifs, les compétences éventuelles, les coûts et le fonctionnement de la maintenance ne sont pas définis par la décision relative au personnel de production.
 
 ### 11.2 Supervision
 
