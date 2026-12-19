@@ -45,6 +45,7 @@
 | 1.0 | 19/12/2026 | Validation de l'organisation simplifiée de la maintenance : équipe centralisée, effectif global, interventions préventives et correctives, arbitrage entre coût de l'équipe et conséquences des pannes. |
 | 1.1 | 19/12/2026 | Validation de l'architecture générale des pannes et de la mobilisation des techniciens selon leur gravité : 1 technicien pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Confirmation des mini-jeux de maintenance prioritaires et de leur effet sur le temps d'intervention. |
 | 1.2 | 19/12/2026 | Validation de la maintenance préventive : suivi de l'usure par équipement, trois politiques d'entretien (économique, standard, renforcée), interventions planifiées mobilisant l'équipe centralisée et opérations de remise en état privilégiées pendant l'intercampagne. |
+| 1.3 | 19/12/2026 | Validation du système d'amélioration des équipements : trois axes indépendants (capacité, fiabilité, efficacité), simulation prévisionnelle des effets sur la chaîne et les utilités, coûts et durées de travaux, immobilisation des équipements et possibilité de programmer plusieurs modernisations simultanément. |
 
 ---
 
@@ -161,11 +162,39 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 
 ### 4.2 Ateliers et bâtiments
 
-**Validé**
-- Les ateliers de production sont des bâtiments distincts.
-- Les ateliers peuvent disposer de niveaux d'amélioration.
-- Le joueur peut construire des ateliers supplémentaires lorsque la progression et les besoins de production le justifient.
-- Les niveaux, coûts et effets des améliorations restent à définir.
+**Décision validée — système général d'amélioration des équipements**
+- Les améliorations sont organisées selon trois axes indépendants, chacun comportant trois niveaux : **capacité**, **fiabilité** et **efficacité**. Il ne s'agit pas de trois niveaux globaux imposant un ensemble fixe d'avantages : le joueur fait progresser chaque axe séparément.
+- Les trois axes sont proposés comme structure commune à tous les équipements. Leurs effets concrets sont adaptés à la fonction de l'équipement ; ils ne doivent pas être artificiels ou identiques partout.
+- **Capacité** : augmente la capacité maximale de traitement ou de production de l'équipement.
+- **Fiabilité** : améliore le comportement de l'équipement face à l'usure et aux pannes, notamment en réduisant son usure et/ou son risque de panne.
+- **Efficacité** : améliore le rendement propre à l'équipement. Selon sa fonction, cela peut réduire la consommation spécifique par tonne traitée, améliorer un rendement matière ou optimiser une performance de procédé.
+- La consommation totale et la consommation spécifique doivent toujours être distinguées. Une hausse de capacité peut augmenter la consommation totale de l'équipement, tandis qu'une amélioration d'efficacité peut réduire la consommation rapportée à une tonne traitée. Une amélioration d'efficacité ne signifie donc pas nécessairement une baisse de la consommation totale.
+- Les trois axes évoluent indépendamment et leurs effets peuvent se cumuler. Le joueur peut privilégier un axe ou répartir ses investissements entre les trois.
+- Les améliorations sont propres aux équipements et leurs effets doivent être évalués à l'échelle de la chaîne industrielle et des utilités.
+
+**Décision validée — simulation prévisionnelle avant investissement**
+- Avant de confirmer une amélioration, le joueur peut consulter une simulation de ses conséquences sur l'usine.
+- La simulation distingue la capacité de l'équipement après travaux, la capacité réellement exploitable par la chaîne et les éventuels nouveaux goulots d'étranglement en amont, en aval ou au niveau des utilités.
+- Elle signale les équipements et infrastructures susceptibles de limiter le gain de production, notamment les réseaux de vapeur, d'électricité, d'eau et d'air comprimé.
+- Elle présente les besoins éventuels d'investissements complémentaires et leur estimation lorsqu'elle est disponible.
+- La simulation ne bloque pas l'investissement : le joueur reste libre de moderniser un équipement même si le gain de production immédiat est nul, par exemple pour préparer une modernisation ultérieure du reste de l'usine.
+- L'analyse doit distinguer le gain de capacité local, le gain de production réellement exploitable et les éventuels investissements complémentaires nécessaires.
+
+**Décision validée — coûts, durée et organisation des travaux**
+- Chaque amélioration possède un coût et une durée propres, déterminés notamment par la taille et l'importance de l'équipement, l'axe amélioré et le niveau visé.
+- Le coût de l'investissement et ses éventuels besoins complémentaires sont présentés au joueur avant validation.
+- Les travaux rendent indisponible l'équipement concerné pendant leur durée. Les équipements parallèles peuvent continuer à fonctionner selon leurs capacités restantes ; les stocks intermédiaires peuvent contribuer à maintenir temporairement une partie de la production.
+- Les travaux peuvent être réalisés pendant la campagne ou l'intercampagne. Le joueur arbitre entre une modernisation immédiate avec perte potentielle de production et une intervention pendant l'intercampagne.
+- Plusieurs améliorations peuvent être programmées et réalisées simultanément, sous réserve que la trésorerie permette de financer les investissements. Chaque chantier conserve sa durée et ses conséquences propres sur la disponibilité des équipements.
+- Les durées indicatives proposées pour le gameplay sont : petite modification, 1 à 3 jours ; modernisation intermédiaire, 4 à 10 jours ; modernisation lourde, 11 à 25 jours. Ces fourchettes sont des catégories de référence à ajuster selon l'équipement et l'amélioration, et non des durées industrielles universelles.
+
+**Ouvert — paramètres à définir**
+- Coûts chiffrés des améliorations par équipement, axe et niveau.
+- Effets chiffrés de chaque niveau sur la capacité, la fiabilité, l'usure, les rendements et les consommations spécifiques.
+- Durées exactes des travaux par équipement et type d'amélioration.
+- Modalités de réalisation des travaux, ressources mobilisées et éventuelles contraintes de chantier.
+- Règles de cumul et limites techniques lorsque plusieurs améliorations sont réalisées sur un même équipement.
+- Conditions et coûts précis des adaptations complémentaires des utilités et des autres ateliers.
 
 **Principe validé — paramètres à définir**
 - Les bâtiments et ateliers possèdent des capacités propres.
@@ -1070,6 +1099,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir le calendrier des campagnes et de l'intercampagne.
 - Définir l'échelle de temps et les vitesses de jeu.
 - Définir les paramètres chiffrés de maintenance préventive et corrective, les incidents et les mini-jeux.
+- Définir les coûts, effets chiffrés et durées des améliorations par équipement et par axe, ainsi que les modalités de travaux et les adaptations complémentaires nécessaires.
 
 ### Conception technique et visuelle
 - Confirmer le moteur et le langage.
