@@ -46,6 +46,7 @@
 | 1.1 | 19/12/2026 | Validation de l'architecture générale des pannes et de la mobilisation des techniciens selon leur gravité : 1 technicien pour une panne mineure, 2 pour une panne majeure et 3 pour une panne critique. Confirmation des mini-jeux de maintenance prioritaires et de leur effet sur le temps d'intervention. |
 | 1.2 | 19/12/2026 | Validation de la maintenance préventive : suivi de l'usure par équipement, trois politiques d'entretien (économique, standard, renforcée), interventions planifiées mobilisant l'équipe centralisée et opérations de remise en état privilégiées pendant l'intercampagne. |
 | 1.3 | 19/12/2026 | Validation du système d'amélioration des équipements : trois axes indépendants (capacité, fiabilité, efficacité), simulation prévisionnelle des effets sur la chaîne et les utilités, coûts et durées de travaux, immobilisation des équipements et possibilité de programmer plusieurs modernisations simultanément. |
+| 1.4 | 20/12/2026 | Clarification de la séparation des ressources de main-d'œuvre : les travaux d'amélioration et d'agrandissement ne mobilisent pas l'équipe interne de maintenance, contrairement aux opérations de maintenance préventive et corrective. |
 
 ---
 
@@ -186,6 +187,7 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 - Les travaux rendent indisponible l'équipement concerné pendant leur durée. Les équipements parallèles peuvent continuer à fonctionner selon leurs capacités restantes ; les stocks intermédiaires peuvent contribuer à maintenir temporairement une partie de la production.
 - Les travaux peuvent être réalisés pendant la campagne ou l'intercampagne. Le joueur arbitre entre une modernisation immédiate avec perte potentielle de production et une intervention pendant l'intercampagne.
 - Plusieurs améliorations peuvent être programmées et réalisées simultanément, sous réserve que la trésorerie permette de financer les investissements. Chaque chantier conserve sa durée et ses conséquences propres sur la disponibilité des équipements.
+- Les opérations d'amélioration et d'agrandissement sont distinctes des opérations de maintenance et d'entretien du point de vue des ressources de main-d'œuvre : elles ne mobilisent pas l'équipe interne de maintenance ni ses techniciens.
 - Les durées indicatives proposées pour le gameplay sont : petite modification, 1 à 3 jours ; modernisation intermédiaire, 4 à 10 jours ; modernisation lourde, 11 à 25 jours. Ces fourchettes sont des catégories de référence à ajuster selon l'équipement et l'amélioration, et non des durées industrielles universelles.
 
 **Ouvert — paramètres à définir**
@@ -925,6 +927,7 @@ La gestion financière repose sur une trésorerie centralisée et une comptabili
 - Une équipe plus importante représente un coût salarial supérieur, mais permet de réduire les délais d'intervention et de mieux entretenir les installations. Le joueur doit arbitrer entre ce coût permanent et les pertes de production ou financières provoquées par les pannes.
 - Les salariés de maintenance suivent le principe de rémunération fixe par salarié retenu pour le personnel de production ; ils constituent un coût de personnel de l'entreprise.
 - Les pièces détachées et consommables de maintenance constituent des dépenses distinctes des salaires.
+- L'équipe de maintenance et ses techniciens sont réservés aux opérations de maintenance et d'entretien, préventives ou correctives. Ils ne sont pas mobilisés pour les travaux d'amélioration, de modernisation ou d'agrandissement, qui relèvent d'une catégorie de travaux distincte.
 
 **Décision validée — types d'intervention**
 - La maintenance comprend deux catégories d'intervention :
