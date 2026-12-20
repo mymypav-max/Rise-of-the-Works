@@ -49,6 +49,7 @@
 | 1.4 | 20/12/2026 | Clarification de la séparation des ressources de main-d'œuvre : les travaux d'amélioration et d'agrandissement ne mobilisent pas l'équipe interne de maintenance, contrairement aux opérations de maintenance préventive et corrective. |
 | 1.5 | 20/12/2026 | Validation du cadre général de construction et de développement du site : ajout d'équipements en parallèle, agrandissement d'ateliers et construction de nouveaux ateliers, avec simulation préalable des effets sur les capacités, les goulets, les utilités, les coûts et les délais. |
 | 1.6 | 20/12/2026 | Validation du principe d'implantation des bâtiments : liberté de placement sur les parcelles acquises, encadrée par des zones recommandées selon la logique industrielle, des contraintes de raccordement et des conséquences logistiques pour les implantations éloignées ou peu cohérentes. |
+| 1.7 | 20/12/2026 | Validation de la circulation visible des camions de livraison et d'expédition sur le site, avec des voies limitées à leurs accès et sans simulation des autres circulations internes. |
 
 ---
 
@@ -256,12 +257,18 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 - L'objectif est de préserver une organisation industrielle compréhensible sans imposer un plan unique ni autoriser une implantation dépourvue de conséquences.
 - À titre d'exemple, la laverie est normalement implantée à proximité de la réception des betteraves et en amont du découpage. Une implantation à l'autre extrémité du site reste envisageable si les liaisons nécessaires sont construites, mais elle entraîne les conséquences logistiques correspondantes.
 
+**Décision validée — circulation des camions de livraison et d'expédition**
+- Les camions sont représentés visuellement et circulent réellement sur le site pendant les opérations de livraison et d'expédition.
+- Sont concernés les camions de livraison de betteraves et les véhicules venant charger les produits et coproduits expédiés : sucre, mélasse et pulpes.
+- Les voies de circulation internes sont limitées aux trajets nécessaires entre l'entrée du site et les zones de réception ou de chargement. Il n'est pas nécessaire de créer ni de simuler un réseau routier pour les déplacements internes des salariés, techniciens ou engins.
+- Les déplacements des camions, leur accès aux zones concernées et les éventuelles files d'attente sont visibles dans la représentation du site.
+
 **Ouvert — paramètres à définir**
 - Forme, dimensions et règles d'acquisition des parcelles.
 - Dimensions au sol de chaque bâtiment et marges d'accès nécessaires.
 - Définition des zones recommandées pour chaque atelier et infrastructure.
 - Coûts, capacités et contraintes des convoyeurs, canalisations, réseaux et raccordements selon les distances.
-- Règles de circulation des camions et accès aux zones de réception, de stockage et d'expédition.
+- Tracé, largeur, coût et capacité des voies réservées aux camions ; organisation des accès, croisements, files d'attente et zones de manœuvre.
 - Possibilité et coût de déplacement, démolition ou reconstruction d'un bâtiment déjà implanté.
 
 ---
