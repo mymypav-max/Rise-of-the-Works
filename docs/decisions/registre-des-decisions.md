@@ -48,6 +48,7 @@
 | 1.3 | 19/12/2026 | Validation du système d'amélioration des équipements : trois axes indépendants (capacité, fiabilité, efficacité), simulation prévisionnelle des effets sur la chaîne et les utilités, coûts et durées de travaux, immobilisation des équipements et possibilité de programmer plusieurs modernisations simultanément. |
 | 1.4 | 20/12/2026 | Clarification de la séparation des ressources de main-d'œuvre : les travaux d'amélioration et d'agrandissement ne mobilisent pas l'équipe interne de maintenance, contrairement aux opérations de maintenance préventive et corrective. |
 | 1.5 | 20/12/2026 | Validation du cadre général de construction et de développement du site : ajout d'équipements en parallèle, agrandissement d'ateliers et construction de nouveaux ateliers, avec simulation préalable des effets sur les capacités, les goulets, les utilités, les coûts et les délais. |
+| 1.6 | 20/12/2026 | Validation du principe d'implantation des bâtiments : liberté de placement sur les parcelles acquises, encadrée par des zones recommandées selon la logique industrielle, des contraintes de raccordement et des conséquences logistiques pour les implantations éloignées ou peu cohérentes. |
 
 ---
 
@@ -238,6 +239,30 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 - Conditions précises nécessitant l'arrêt temporaire d'un équipement ou d'un atelier pendant les travaux.
 - Modalités de raccordement et de mise en service des nouveaux équipements et ateliers.
 - Organisation détaillée des ressources de chantier, sans mobilisation de l'équipe de maintenance.
+
+
+**Décision validée — terrain évolutif et implantation des bâtiments**
+- Le terrain industriel est composé de parcelles constructibles que le joueur peut acquérir progressivement.
+- Le joueur choisit les parcelles qu'il souhaite acheter et dispose d'une liberté de placement des bâtiments à l'intérieur des surfaces acquises, sous réserve des contraintes de construction et d'accessibilité.
+- Chaque bâtiment possède une emprise au sol définie. Les bâtiments ne peuvent pas se chevaucher.
+- Les accès routiers et les raccordements aux réseaux industriels nécessaires doivent être pris en compte lors de l'implantation.
+- Les bâtiments ne sont pas associés à un emplacement fixe unique sur le terrain : le joueur conserve le choix de leur position.
+
+**Décision validée — cohérence industrielle et conséquences logistiques de l'implantation**
+- La liberté de placement est encadrée par la logique du procédé industriel. Chaque atelier dispose d'une zone d'implantation recommandée en fonction de sa place dans la chaîne de production et de ses flux entrants et sortants.
+- Des emplacements alternatifs peuvent rester possibles afin de préserver les choix d'organisation du joueur.
+- Une implantation éloignée ou peu cohérente n'est pas systématiquement interdite. Elle peut entraîner des contraintes et des coûts logistiques supplémentaires, notamment pour les convoyeurs, canalisations, réseaux et raccordements nécessaires au transport des matières ou des utilités.
+- Les conséquences d'une implantation doivent rester lisibles pour le joueur : coût supplémentaire, longueur ou complexité des liaisons et éventuelles contraintes de circulation.
+- L'objectif est de préserver une organisation industrielle compréhensible sans imposer un plan unique ni autoriser une implantation dépourvue de conséquences.
+- À titre d'exemple, la laverie est normalement implantée à proximité de la réception des betteraves et en amont du découpage. Une implantation à l'autre extrémité du site reste envisageable si les liaisons nécessaires sont construites, mais elle entraîne les conséquences logistiques correspondantes.
+
+**Ouvert — paramètres à définir**
+- Forme, dimensions et règles d'acquisition des parcelles.
+- Dimensions au sol de chaque bâtiment et marges d'accès nécessaires.
+- Définition des zones recommandées pour chaque atelier et infrastructure.
+- Coûts, capacités et contraintes des convoyeurs, canalisations, réseaux et raccordements selon les distances.
+- Règles de circulation des camions et accès aux zones de réception, de stockage et d'expédition.
+- Possibilité et coût de déplacement, démolition ou reconstruction d'un bâtiment déjà implanté.
 
 ---
 
@@ -1140,6 +1165,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir les paramètres chiffrés de maintenance préventive et corrective, les incidents et les mini-jeux.
 - Définir les coûts, effets chiffrés et durées des améliorations par équipement et par axe, ainsi que les modalités de travaux et les adaptations complémentaires nécessaires.
 - Définir les coûts, durées, capacités d'accueil, emprises au sol, raccordements et modalités de mise en service des constructions et agrandissements.
+- Définir le découpage du terrain en parcelles, les zones d'implantation recommandées, les contraintes logistiques liées aux distances et les règles d'accès et de circulation.
 
 ### Conception technique et visuelle
 - Confirmer le moteur et le langage.
