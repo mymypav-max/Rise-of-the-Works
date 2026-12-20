@@ -47,6 +47,7 @@
 | 1.2 | 19/12/2026 | Validation de la maintenance préventive : suivi de l'usure par équipement, trois politiques d'entretien (économique, standard, renforcée), interventions planifiées mobilisant l'équipe centralisée et opérations de remise en état privilégiées pendant l'intercampagne. |
 | 1.3 | 19/12/2026 | Validation du système d'amélioration des équipements : trois axes indépendants (capacité, fiabilité, efficacité), simulation prévisionnelle des effets sur la chaîne et les utilités, coûts et durées de travaux, immobilisation des équipements et possibilité de programmer plusieurs modernisations simultanément. |
 | 1.4 | 20/12/2026 | Clarification de la séparation des ressources de main-d'œuvre : les travaux d'amélioration et d'agrandissement ne mobilisent pas l'équipe interne de maintenance, contrairement aux opérations de maintenance préventive et corrective. |
+| 1.5 | 20/12/2026 | Validation du cadre général de construction et de développement du site : ajout d'équipements en parallèle, agrandissement d'ateliers et construction de nouveaux ateliers, avec simulation préalable des effets sur les capacités, les goulets, les utilités, les coûts et les délais. |
 
 ---
 
@@ -202,6 +203,41 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 - Les bâtiments et ateliers possèdent des capacités propres.
 - Les capacités des infrastructures annexes peuvent limiter les ateliers de production.
 - Les capacités supplémentaires doivent avoir un coût de construction et des coûts d'exploitation cohérents.
+
+
+**Décision validée — construction de nouveaux équipements et développement des ateliers**
+- Le développement du site distingue trois types d'opérations :
+  1. **Ajout d'un équipement en parallèle** dans un atelier existant, sous réserve de la place et des infrastructures disponibles.
+  2. **Agrandissement d'un atelier existant**, afin d'augmenter sa capacité d'accueil ou d'adapter ses infrastructures pour recevoir des équipements supplémentaires.
+  3. **Construction d'un nouvel atelier**, avec un nouveau bâtiment destiné à une activité ou à une ligne de production supplémentaire.
+- Chaque opération nécessite un emplacement ou une emprise suffisante sur le terrain de l'usine.
+- Chaque projet possède un coût d'investissement et une durée de réalisation propres. Les coûts des équipements, des bâtiments et des raccordements nécessaires sont présentés avant le lancement.
+- Les besoins et capacités des réseaux industriels — vapeur, électricité, eau et air comprimé — doivent être pris en compte dans l'étude du projet.
+- La mise en service intervient après la réalisation des travaux et les raccordements nécessaires ; un équipement nouvellement installé ne contribue pas à la production avant sa mise en service.
+- Les travaux de construction et d'agrandissement mobilisent des ressources de chantier distinctes de l'équipe interne de maintenance. Ils ne consomment pas les techniciens réservés à la maintenance préventive et corrective.
+
+**Décision validée — continuité de production pendant les travaux**
+- L'ajout d'un équipement en parallèle ne provoque pas automatiquement l'arrêt des équipements déjà en fonctionnement.
+- L'agrandissement d'un atelier peut être réalisé sans arrêt complet de l'atelier lorsque la nature des travaux le permet. Certains travaux ou raccordements peuvent toutefois nécessiter l'arrêt temporaire des installations concernées.
+- La construction d'un nouvel atelier n'interrompt pas directement les ateliers existants. Ses raccordements définitifs peuvent néanmoins nécessiter des arrêts temporaires ciblés.
+- Les équipements déjà en service continuent de fonctionner dans les limites de leur disponibilité et des contraintes de chantier.
+
+**Décision validée — simulation prévisionnelle des projets de construction**
+- Avant de confirmer un projet, le joueur peut consulter une simulation de ses conséquences sur l'usine.
+- La simulation présente le gain de capacité théorique apporté par le projet et le débit réellement exploitable à l'échelle de la chaîne de production.
+- Elle identifie les éventuels nouveaux goulets d'étranglement en amont, en aval ou au niveau des utilités, notamment les réseaux de vapeur, d'électricité, d'eau et d'air comprimé.
+- Elle indique les investissements complémentaires éventuellement nécessaires, avec leur coût estimé lorsqu'il est disponible.
+- La simulation présente le coût et la durée estimée du projet avant validation.
+- Elle informe le joueur des éventuelles conséquences sur la disponibilité des installations existantes pendant les travaux.
+- La simulation constitue une aide à la décision et ne bloque pas le lancement du projet : le joueur reste libre de construire une capacité qui ne procure pas immédiatement de gain de production exploitable.
+
+**Ouvert — paramètres à définir**
+- Coûts et durées chiffrés selon le type de projet, l'atelier et l'équipement.
+- Capacité d'accueil initiale des bâtiments et limites d'agrandissement.
+- Emprises au sol, règles d'occupation des emplacements et éventuelles réserves foncières.
+- Conditions précises nécessitant l'arrêt temporaire d'un équipement ou d'un atelier pendant les travaux.
+- Modalités de raccordement et de mise en service des nouveaux équipements et ateliers.
+- Organisation détaillée des ressources de chantier, sans mobilisation de l'équipe de maintenance.
 
 ---
 
@@ -1103,6 +1139,7 @@ La liste suivante constitue le suivi des principaux sujets ouverts. Elle ne cons
 - Définir l'échelle de temps et les vitesses de jeu.
 - Définir les paramètres chiffrés de maintenance préventive et corrective, les incidents et les mini-jeux.
 - Définir les coûts, effets chiffrés et durées des améliorations par équipement et par axe, ainsi que les modalités de travaux et les adaptations complémentaires nécessaires.
+- Définir les coûts, durées, capacités d'accueil, emprises au sol, raccordements et modalités de mise en service des constructions et agrandissements.
 
 ### Conception technique et visuelle
 - Confirmer le moteur et le langage.
