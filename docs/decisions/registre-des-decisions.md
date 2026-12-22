@@ -51,6 +51,7 @@
 | 1.6 | 20/12/2026 | Validation du principe d'implantation des bâtiments : liberté de placement sur les parcelles acquises, encadrée par des zones recommandées selon la logique industrielle, des contraintes de raccordement et des conséquences logistiques pour les implantations éloignées ou peu cohérentes. |
 | 1.7 | 20/12/2026 | Validation de la circulation visible des camions de livraison et d'expédition sur le site, avec des voies limitées à leurs accès et sans simulation des autres circulations internes. |
 | 1.8 | 22/12/2026 | Clarification de la séparation entre animation visuelle des camions et flux quantitatifs réels : les contrats actifs déclenchent les circulations visibles, tandis que les volumes réels restent gérés par les systèmes économiques et de production, y compris les achats ponctuels supplémentaires. |
+| 1.9 | 22/12/2026 | Validation de l'organisation visuelle des zones de réception et d'expédition : aire de manœuvre commune aux deux postes betteraves et zone d'expédition distincte pour chaque produit, sans simulation logistique des camions. |
 
 ---
 
@@ -854,6 +855,27 @@ Ces capacités sont des paramètres de conception du jeu calculés à partir du 
 - Capacité et organisation des installations de chargement des pulpes humides.
 
 ---
+
+
+### 9.5 Organisation visuelle des zones de réception et d'expédition
+
+**Décision validée — réception des betteraves**
+- Les deux postes de déchargement des betteraves sont accessibles depuis une même aire de manœuvre commune.
+- La zone de réception est représentée simplement : accès des camions, aire de manœuvre commune, deux postes de déchargement et sortie.
+- Aucun système détaillé de file d'attente, de stationnement, de manœuvre individuelle ou de temps de déchargement n'est simulé.
+
+**Décision validée — zones d'expédition**
+- Chaque produit dispose de sa propre zone d'expédition, distincte des autres :
+  - sucre cristallisé en vrac ;
+  - mélasse ;
+  - pulpes humides.
+- Ces zones sont des espaces visuels dédiés au chargement du produit correspondant.
+
+**Règle générale — animation d'ambiance uniquement**
+- La circulation des camions sur le site constitue une animation visuelle destinée à rendre l'usine plus vivante.
+- Elle ne représente pas les quantités réellement réceptionnées ou expédiées et ne sert pas au calcul des flux de matières.
+- Aucune simulation détaillée des files d'attente, des manœuvres, du stationnement ou des temps de chargement/déchargement n'est nécessaire.
+- Les quantités réellement achetées, réceptionnées, stockées, traitées, vendues et expédiées restent exclusivement gérées par les systèmes économiques et de production, conformément à la règle définie en version 1.8.
 
 ## 10. Économie et commercialisation
 
