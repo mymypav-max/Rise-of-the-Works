@@ -50,6 +50,7 @@
 | 1.5 | 20/12/2026 | Validation du cadre général de construction et de développement du site : ajout d'équipements en parallèle, agrandissement d'ateliers et construction de nouveaux ateliers, avec simulation préalable des effets sur les capacités, les goulets, les utilités, les coûts et les délais. |
 | 1.6 | 20/12/2026 | Validation du principe d'implantation des bâtiments : liberté de placement sur les parcelles acquises, encadrée par des zones recommandées selon la logique industrielle, des contraintes de raccordement et des conséquences logistiques pour les implantations éloignées ou peu cohérentes. |
 | 1.7 | 20/12/2026 | Validation de la circulation visible des camions de livraison et d'expédition sur le site, avec des voies limitées à leurs accès et sans simulation des autres circulations internes. |
+| 1.8 | 22/12/2026 | Clarification de la séparation entre animation visuelle des camions et flux quantitatifs réels : les contrats actifs déclenchent les circulations visibles, tandis que les volumes réels restent gérés par les systèmes économiques et de production, y compris les achats ponctuels supplémentaires. |
 
 ---
 
@@ -262,6 +263,14 @@ Le jeu doit rester agréable et accessible. Il ne s'agit pas d'un simulateur d'i
 - Sont concernés les camions de livraison de betteraves et les véhicules venant charger les produits et coproduits expédiés : sucre, mélasse et pulpes.
 - Les voies de circulation internes sont limitées aux trajets nécessaires entre l'entrée du site et les zones de réception ou de chargement. Il n'est pas nécessaire de créer ni de simuler un réseau routier pour les déplacements internes des salariés, techniciens ou engins.
 - Les déplacements des camions, leur accès aux zones concernées et les éventuelles files d'attente sont visibles dans la représentation du site.
+
+**Décision validée — distinction entre flux visuels de camions et flux quantitatifs réels**
+- La circulation visible des camions constitue une animation destinée à renforcer le réalisme du site. Elle ne représente pas quantitativement les livraisons ou expéditions réelles.
+- Pour les betteraves, la présence d'au moins un contrat d'achat actif déclenche un flux visuel continu de camions entrants. En l'absence de contrat d'achat actif, ce flux visuel s'arrête.
+- Les achats ponctuels ou supplémentaires de betteraves restent pleinement pris en compte dans les quantités réellement achetées, livrées, stockées et traitées. Ils ne génèrent pas de camions visuels supplémentaires et ne modifient pas la représentation des camions.
+- Pour les expéditions, le même principe visuel s'applique par catégorie de produit : un flux de camions est visible tant qu'au moins un contrat de vente correspondant est actif. En l'absence de contrat actif pour cette catégorie, le flux visuel correspondant s'arrête.
+- Le nombre, la fréquence et la circulation des camions représentés à l'écran ne doivent donc jamais être utilisés pour calculer les volumes de marchandises.
+- Les quantités réelles achetées, livrées, traitées, vendues et expédiées sont déterminées par les systèmes économiques et de production du jeu, et consultables dans les statistiques.
 
 **Ouvert — paramètres à définir**
 - Forme, dimensions et règles d'acquisition des parcelles.
